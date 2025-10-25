@@ -1,5 +1,5 @@
-# I AM X
-I AM X is a minimalist, modern and well-crafted responsive HTML5 resume template for any kind of creative professionals to show their education, experience, skills, and works history in a perfect way.
+# I AM BM-NAPOLI
+I AM BM-NAPOLI is a minimalist, modern and well-crafted responsive HTML5 resume template for any kind of creative professionals to show their education, experience, skills, and works history in a perfect way.
 
 ![alt text](http://trendytheme.net/wp-content/uploads/edd/2015/10/Futani-Admin-Board-Preview-11.jpg "iamx")
 
@@ -18,6 +18,6 @@ Use it freely but please do not republish, distribute or sell "as-is". Please cr
 - <a href="http://vestride.github.io/Shuffle/" target="_blank">Shuffle</a>
 
 #Misc
-Follow Ahmed: <a href="https://twitter.com/ahmedfaruk_me" target="_blank">Twitter</a>, <a href="https://www.facebook.com/ahmedfaruk.me" target="_blank">Facebook</a>, <a href="https://plus.google.com/u/0/114068300126923667161" target="_blank">Google+</a>
+Follow HIMIN: <a href="https://twitter.com/ahmedfaruk_me" target="_blank">Twitter</a>, <a href="https://www.facebook.com/ahmedfaruk.me" target="_blank">Facebook</a>, <a href="https://plus.google.com/u/0/114068300126923667161" target="_blank">Google+</a>
 
 <a href="http://trendytheme.net/" target="_blank">&copy; trendytheme </a>
